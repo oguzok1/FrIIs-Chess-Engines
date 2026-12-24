@@ -9,13 +9,13 @@ Each project retains its own copyright and license.
 
 - Repository: https://github.com/LeelaChessZero/lc0
 - License: GPL-3.0-or-later
-- Additional files: neural network weights may have separate terms.
+- Additional files: neural network weights are required for engine analysis and may have separate licenses or terms.
 
 ## Maia-3
 
 - Repository: https://github.com/CSSLab/maia-chess
 - License: AGPL-3.0
-- Additional files: model weights may have separate terms.
+- Additional files: model weights are required and may have separate licenses or terms.
 
 ## Patricia
 

@@ -1,3 +1,4 @@
+
 {
   "schema_version": 1,
   "engines": [
@@ -28,7 +29,12 @@
       "dependencies": [
         {
           "type": "network",
-          "required": true
+          "required": true,
+          "source": {
+            "type": "catalog_page",
+            "url": "https://lczero.org/play/networks/bestnets/"
+          },
+          "selection": "choose_compatible_network"
         }
       ]
     },
@@ -36,13 +42,36 @@
       "id": "maia",
       "name": "Maia-3",
       "source": {
-        "type": "official_repository",
-        "repository": "CSSLab/maia-chess"
+        "type": "github_repository",
+        "repository": "CSSLab/maia3"
+      },
+      "runtime": {
+        "type": "python",
+        "minimum_version": "3.10",
+        "install": "python -m pip install ."
       },
       "dependencies": [
         {
           "type": "model",
-          "required": true
+          "required": true,
+          "selection": "one",
+          "options": [
+            {
+              "id": "maia3-5m",
+              "repository": "UofTCSSLab/Maia3-5M",
+              "url": "https://huggingface.co/UofTCSSLab/Maia3-5M"
+            },
+            {
+              "id": "maia3-23m",
+              "repository": "UofTCSSLab/Maia3-23M",
+              "url": "https://huggingface.co/UofTCSSLab/Maia3-23M"
+            },
+            {
+              "id": "maia3-79m",
+              "repository": "UofTCSSLab/Maia3-79M",
+              "url": "https://huggingface.co/UofTCSSLab/Maia3-79M"
+            }
+          ]
         }
       ]
     },

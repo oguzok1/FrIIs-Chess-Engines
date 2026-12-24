@@ -26,7 +26,7 @@ Each project retains its own copyright and license.
 
 - Version: 0.2
 - Repository: https://github.com/oguzok1/FrIIs-Chess-Engines
-- License: See LICENSE.
+- License: MIT
 
 ## Stockfish
 

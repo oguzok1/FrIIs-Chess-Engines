@@ -5,29 +5,55 @@
       "id": "reedc",
       "name": "ReedC",
       "version": "0.2",
-      "source": "release",
-      "repository": "oguzok1/FrIIs-Chess-Engines",
-      "tag": "reedc-v0.2",
-      "platform": "windows-x64",
-      "sha256": "DE90951A3D36391D951F067091AA780D30CE02C0DD76AE9C0CEB645C4B8E7965"
+      "source": {
+        "type": "github_release",
+        "repository": "oguzok1/FrIIs-Chess-Engines",
+        "tag": "reedc-v0.2",
+        "asset": "ReedC.exe"
+      },
+      "platforms": {
+        "windows-x64": {
+          "sha256": "DE90951A3D36391D951F067091AA780D30CE02C0DD76AE9C0CEB645C4B8E7965"
+        }
+      }
     },
     {
       "id": "lc0",
       "name": "Leela Chess Zero",
-      "source": "github_latest",
-      "repository": "LeelaChessZero/lc0"
+      "source": {
+        "type": "github_release",
+        "repository": "LeelaChessZero/lc0",
+        "release": "latest"
+      },
+      "dependencies": [
+        {
+          "type": "network",
+          "required": true
+        }
+      ]
     },
     {
       "id": "maia",
       "name": "Maia-3",
-      "source": "github_latest",
-      "repository": "CSSLab/maia-chess"
+      "source": {
+        "type": "official_repository",
+        "repository": "CSSLab/maia-chess"
+      },
+      "dependencies": [
+        {
+          "type": "model",
+          "required": true
+        }
+      ]
     },
     {
       "id": "patricia",
       "name": "Patricia",
-      "source": "github_latest",
-      "repository": "Adam-Kulju/Patricia"
+      "source": {
+        "type": "github_release",
+        "repository": "Adam-Kulju/Patricia",
+        "release": "latest"
+      }
     }
   ]
 }

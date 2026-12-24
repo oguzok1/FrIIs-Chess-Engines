@@ -1,1 +1,14 @@
-
+{
+  "schema_version": 1,
+  "engines": [
+    {
+      "id": "reedc",
+      "name": "ReedC",
+      "version": "0.2",
+      "platform": "windows-x64",
+      "file": "ReedC.exe",
+      "download_url": "https://github.com/oguzok1/FrIIs-Chess-Engines/releases/download/reedc-v0.2/ReedC.exe",
+      "sha256": "DE90951A3D36391D951F067091AA780D30CE02C0DD76AE9C0CEB645C4B8E7965"
+    }
+  ]
+}

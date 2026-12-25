@@ -36,6 +36,20 @@ It is not included in this repository's engine catalog.
 - Official repository: https://github.com/official-stockfish/Stockfish
 - License: GPL-3.0
 
+### Lumbra’s Gigabase
+
+Chess game database compiled by Michael Jansen.
+
+- Website: https://lumbrasgigabase.com/
+- Copyright: © 2024–2026 Michael Jansen
+- Main database license: [CC BY-NC 4.0](https://creativecommons.org/licenses/by-nc/4.0/)
+- Separate Lichess data: [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/)
+
+The database is used as a source of chess games for ReedC development, training and testing.
+
+The database is not part of the ReedC engine source code.
+
+
 ---
 
 This document is informational and does not replace

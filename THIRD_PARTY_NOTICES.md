@@ -36,7 +36,7 @@ It is not included in this repository's engine catalog.
 - Official repository: https://github.com/official-stockfish/Stockfish
 - License: GPL-3.0
 
-### Lumbra’s Gigabase
+## Lumbra’s Gigabase
 
 Chess game database compiled by Michael Jansen.
 
